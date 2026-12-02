@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+# plots the notebook saves next to itself when run locally (README images live in images/)
+/*.png
